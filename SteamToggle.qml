@@ -5,6 +5,7 @@ import qs.Common
 import qs.Services
 import qs.Widgets
 import qs.Modules.Plugins
+import qs.DCommon.Widgets
 
 PluginComponent {
     id: root
@@ -132,7 +133,7 @@ PluginComponent {
                             anchors.centerIn: parent
                             spacing: Theme.spacingXS
 
-                            DankIcon {
+                            DIcon {
                                 name: "play_arrow"
                                 size: 18
                                 color: root.isRunning ? Theme.surfaceVariantText : Theme.primary
@@ -174,7 +175,7 @@ PluginComponent {
                             anchors.centerIn: parent
                             spacing: Theme.spacingXS
 
-                            DankIcon {
+                            DIcon {
                                 name: "stop"
                                 size: 18
                                 color: !root.isRunning ? Theme.surfaceVariantText : Theme.error
@@ -209,7 +210,7 @@ PluginComponent {
 
     horizontalBarPill: Component {
         Row {
-            DankIcon { 
+            DIcon { 
                 name: "sports_esports"
                 color: root.isRunning ? Theme.primary : Theme.surfaceVariantText 
             }
@@ -218,7 +219,7 @@ PluginComponent {
 
     verticalBarPill: Component {
         Column {
-            DankIcon { 
+            DIcon { 
                 name: "sports_esports"
                 color: root.isRunning ? Theme.primary : Theme.surfaceVariantText 
             }
